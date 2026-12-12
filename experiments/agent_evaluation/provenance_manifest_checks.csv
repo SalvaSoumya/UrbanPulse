@@ -1,0 +1,2 @@
+file,valid_json,top_level_type,keys,notes
+data\manifests\chicago_crashes_manifest.json,True,dict,"dataset_name, source_url, source_file, output_file, created_at_utc, source_sha256, row_count, source_columns",JSON syntax valid; field completeness requires schema review.

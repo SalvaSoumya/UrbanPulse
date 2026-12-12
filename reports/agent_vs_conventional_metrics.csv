@@ -1,0 +1,7 @@
+dimension,conventional,agent_assisted,absolute_delta
+Schema Mapping Precision,1.0,1.0,0.0
+Schema Mapping Recall,0.3043,0.6957,0.3914
+Schema Mapping F1-Score,0.4667,0.8205,0.3538
+Schema Mapping Accuracy,0.4074,0.7407,0.3333
+Row Multiplication Incidents,1.0,0.0,-1.0
+Automated Provenance Manifest,0.0,1.0,1.0

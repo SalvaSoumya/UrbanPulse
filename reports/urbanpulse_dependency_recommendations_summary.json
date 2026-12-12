@@ -1,0 +1,24 @@
+{
+  "dataset_rows": 49385,
+  "known_target_rows": 49274,
+  "overall_injury_rate": 0.18137354385680074,
+  "grouping_fields": [
+    "lighting_condition",
+    "weather_condition",
+    "trafficway_type",
+    "first_crash_type",
+    "osm_highway_type",
+    "osm_oneway",
+    "posted_speed_limit"
+  ],
+  "recommendation_count": 16,
+  "dependency_graph_nodes": 10,
+  "dependency_graph_edges": 9,
+  "recommendation_graph_nodes": 34,
+  "recommendation_graph_edges": 33,
+  "limitations": [
+    "Descriptive analysis among recorded crashes only.",
+    "Heuristic thresholds are not a statistical test.",
+    "Associations do not establish causality."
+  ]
+}

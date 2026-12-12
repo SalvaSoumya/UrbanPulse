@@ -1,0 +1,9 @@
+claim,reported_value,validated_point_estimate,ci_or_test_result,p_value,status
+OSM Roadway F1 Point Improvement,+0.0147,+0.0148,"[+0.0054, +0.0239] (Paired) / [+0.0052, +0.0246] (Block)",p = 0.0010 (empirical) / p = 0.0020 (Davison),Supported as threshold-dependent trend
+OSM Roadway ROC-AUC Improvement,+0.0007,+0.0007,"[-0.0016, +0.0029] (Paired) / [-0.0014, +0.0029] (Block)",p = 0.5820,NOT SIGNIFICANT (Null)
+OSM Classification Error Discordance,Not reported,n01=224 vs n10=188,Chi2 = 2.9733 (McNemar),p = 0.0846,NOT SIGNIFICANT at alpha=0.05
+Environmental Features Benefit,-0.0012,-0.0012,"[-0.0111, +0.0084] (Paired Bootstrap)",p > 0.05,CONFIRMED NULL EFFECT
+Prospective Pilot Sparsity Reconciliation,68.8% sparsity vs 31.23% positive,Complementary test proportions,"6,855 pos (31.23%) vs 15,097 zero (68.77%)",N/A,Reconciled as exact mathematical complements
+Model Test Instance Alignment,Identical test cohort,"N = 9,855 holdout instances","Thresholds selected on Val (N = 7,884)",N/A,Verified identical instances & leak-free tuning
+Conventional Row Multiplication,"16,286 rows","16,286 rows",Reproducible under duplicate key injection,N/A,Supported as synthetic stress test
+Agent Zero False Positive Mapping,FP = 0,FP = 0,27-case benchmark case audit,N/A,Supported on curated benchmark

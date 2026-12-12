@@ -1,0 +1,116 @@
+{
+  "input_coverage": {
+    "source_file": "data\\processed\\chicago_crashes_spatial_ready.csv",
+    "raw_rows": 49385,
+    "valid_rows_used": 49385,
+    "timestamp_min": "2026-05-05 00:00:00",
+    "timestamp_max": "2026-10-09 00:00:00",
+    "unique_dates": 158,
+    "unique_grid_cells": 692,
+    "raw_rows_exactly_50000": false,
+    "note": "A 50,000-row file may be a capped extract; verify source download coverage before treating zero-crash labels as confirmed negatives."
+  },
+  "zero_crash_label_audit": {
+    "panel_rows": 107016,
+    "zero_crash_cell_days": 72788,
+    "zero_crash_cell_day_fraction": 0.6801599760783434,
+    "positive_next_day_rate": 0.31800852209015473,
+    "cells": 686,
+    "calendar_days": 156,
+    "train_end": "2026-08-06 00:00:00",
+    "validation_end": "2026-09-06 00:00:00",
+    "test_start": "2026-09-07 00:00:00",
+    "warning": "Zero means no crash in this downloaded extract, not independently verified absence of a crash."
+  },
+  "temporal_splits": [
+    {
+      "split": "train",
+      "rows": 63798,
+      "start": "2026-05-06 00:00:00",
+      "end": "2026-08-06 00:00:00",
+      "positive_rate": 0.32048026583905453
+    },
+    {
+      "split": "validation",
+      "rows": 21266,
+      "start": "2026-08-07 00:00:00",
+      "end": "2026-09-06 00:00:00",
+      "positive_rate": 0.3165146242828929
+    },
+    {
+      "split": "test",
+      "rows": 21952,
+      "start": "2026-09-07 00:00:00",
+      "end": "2026-10-08 00:00:00",
+      "positive_rate": 0.31227223032069973
+    }
+  ],
+  "results": [
+    {
+      "model": "Random Forest reference",
+      "threshold": 0.4,
+      "rows": 21952,
+      "positive_rate": 0.31227223032069973,
+      "accuracy": 0.6137937317784257,
+      "precision": 0.4353231848250578,
+      "recall": 0.7967906637490882,
+      "f1": 0.5630347386867334,
+      "roc_auc": 0.7243774769014977,
+      "average_precision": 0.520599525554987
+    },
+    {
+      "model": "Random Forest tuned",
+      "threshold": 0.4,
+      "rows": 21952,
+      "positive_rate": 0.31227223032069973,
+      "accuracy": 0.6185313411078717,
+      "precision": 0.4375462544198668,
+      "recall": 0.7762217359591539,
+      "f1": 0.5596339924274295,
+      "roc_auc": 0.7247921259202645,
+      "average_precision": 0.5212566065746278
+    },
+    {
+      "model": "Logistic Regression",
+      "threshold": 0.4,
+      "rows": 21952,
+      "positive_rate": 0.31227223032069973,
+      "accuracy": 0.639896137026239,
+      "precision": 0.4506114769520226,
+      "recall": 0.6987600291757841,
+      "f1": 0.5478981984558192,
+      "roc_auc": 0.7095763950378362,
+      "average_precision": 0.516036621276009
+    },
+    {
+      "model": "Persistence baseline",
+      "threshold": 0.5,
+      "rows": 21952,
+      "positive_rate": 0.31227223032069973,
+      "accuracy": 0.6457725947521866,
+      "precision": 0.43500352858151026,
+      "recall": 0.449598832968636,
+      "f1": 0.442180774748924,
+      "roc_auc": 0.5984166286315669,
+      "average_precision": 0.38120839755809316
+    },
+    {
+      "model": "Training prevalence baseline",
+      "threshold": 0.5,
+      "rows": 21952,
+      "positive_rate": 0.31227223032069973,
+      "accuracy": 0.6877277696793003,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5,
+      "average_precision": 0.31227223032069973
+    }
+  ],
+  "best_test_f1_model": "Random Forest reference",
+  "best_test_f1": 0.5630347386867334,
+  "best_baseline_f1": 0.442180774748924,
+  "best_model_f1": 0.5630347386867334,
+  "model_beats_best_baseline_on_f1": true,
+  "interpretation": "Exploratory recorded-crash grid-day prediction only. This does not verify true zero-crash days or establish deployment readiness. The source may be capped at 50,000 records."
+}

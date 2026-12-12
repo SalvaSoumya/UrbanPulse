@@ -1,0 +1,2 @@
+source_file,raw_rows,valid_rows_used,timestamp_min,timestamp_max,unique_dates,unique_grid_cells,raw_rows_exactly_50000,note
+data\processed\chicago_crashes_spatial_ready.csv,49385,49385,2026-05-05 00:00:00,2026-10-09 00:00:00,158,692,False,"A 50,000-row file may be a capped extract; verify source download coverage before treating zero-crash labels as confirmed negatives."

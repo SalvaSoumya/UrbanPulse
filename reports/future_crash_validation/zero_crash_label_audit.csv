@@ -1,0 +1,2 @@
+panel_rows,zero_crash_cell_days,zero_crash_cell_day_fraction,positive_next_day_rate,cells,calendar_days,train_end,validation_end,test_start,warning
+107016,72788,0.6801599760783434,0.31800852209015473,686,156,2026-08-06 00:00:00,2026-09-06 00:00:00,2026-09-07 00:00:00,"Zero means no crash in this downloaded extract, not independently verified absence of a crash."

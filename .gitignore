@@ -1,0 +1,58 @@
+@'
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python virtual environments
+.venv/
+.venv-1/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Frontend dependencies and build outputs
+node_modules/
+dist/
+build/
+.vite/
+.next/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+_checkpoints/
+
+# Large datasets and trained models
+/data/
+/models/
+*.joblib
+*.pkl
+*.pickle
+*.graphml
+*.parquet
+
+# Temporary files
+/cache/
+/scratch/
+*.log
+*.tmp
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Testing outputs
+.coverage
+htmlcov/
+'@ | Set-Content -Encoding ascii .gitignore

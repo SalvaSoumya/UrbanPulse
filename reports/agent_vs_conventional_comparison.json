@@ -1,0 +1,526 @@
+{
+  "benchmark_title": "Agent-Assisted vs Conventional Integration Benchmark",
+  "generated_at_utc": "2026-10-23T17:45:44Z",
+  "schema_mapping_comparison": {
+    "conventional": {
+      "method": "Conventional Exact-Match Baseline",
+      "total_cases": 27,
+      "mapped_cases": 7,
+      "true_positives": 7,
+      "false_positives": 0,
+      "true_negatives": 4,
+      "false_negatives": 16,
+      "accuracy": 0.4074,
+      "precision": 1.0,
+      "recall": 0.3043,
+      "f1_score": 0.4667,
+      "execution_time_ms": 0.008,
+      "details": [
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "crash_record_id",
+          "expected_target": "crash_record_id",
+          "predicted_target": "crash_record_id",
+          "is_correct": true,
+          "category": "exact"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "crash_date",
+          "expected_target": "crash_date",
+          "predicted_target": "crash_date",
+          "is_correct": true,
+          "category": "exact"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "posted_speed_limit",
+          "expected_target": "posted_speed_limit",
+          "predicted_target": "posted_speed_limit",
+          "is_correct": true,
+          "category": "exact"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "weather_condition",
+          "expected_target": "weather_condition",
+          "predicted_target": "weather_condition",
+          "is_correct": true,
+          "category": "exact"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "lighting_condition",
+          "expected_target": "lighting_condition",
+          "predicted_target": "lighting_condition",
+          "is_correct": true,
+          "category": "exact"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "first_crash_type",
+          "expected_target": "first_crash_type",
+          "predicted_target": "None",
+          "is_correct": false,
+          "category": "exact"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "trafficway_type",
+          "expected_target": "trafficway_type",
+          "predicted_target": "None",
+          "is_correct": false,
+          "category": "exact"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "latitude",
+          "expected_target": "latitude",
+          "predicted_target": "latitude",
+          "is_correct": true,
+          "category": "exact"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "longitude",
+          "expected_target": "longitude",
+          "predicted_target": "longitude",
+          "is_correct": true,
+          "category": "exact"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "collision_date",
+          "expected_target": "crash_date",
+          "predicted_target": "None",
+          "is_correct": false,
+          "category": "alias"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "date_of_crash",
+          "expected_target": "crash_date",
+          "predicted_target": "None",
+          "is_correct": false,
+          "category": "alias"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "incident_id",
+          "expected_target": "crash_record_id",
+          "predicted_target": "None",
+          "is_correct": false,
+          "category": "alias"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "event_id",
+          "expected_target": "crash_record_id",
+          "predicted_target": "None",
+          "is_correct": false,
+          "category": "alias"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "speed_limit",
+          "expected_target": "posted_speed_limit",
+          "predicted_target": "None",
+          "is_correct": false,
+          "category": "alias"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "posted_speed",
+          "expected_target": "posted_speed_limit",
+          "predicted_target": "None",
+          "is_correct": false,
+          "category": "alias"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "weather",
+          "expected_target": "weather_condition",
+          "predicted_target": "None",
+          "is_correct": false,
+          "category": "alias"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "weather_cond",
+          "expected_target": "weather_condition",
+          "predicted_target": "None",
+          "is_correct": false,
+          "category": "alias"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "lighting",
+          "expected_target": "lighting_condition",
+          "predicted_target": "None",
+          "is_correct": false,
+          "category": "alias"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "crash_type",
+          "expected_target": "first_crash_type",
+          "predicted_target": "None",
+          "is_correct": false,
+          "category": "alias"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "roadway_type",
+          "expected_target": "trafficway_type",
+          "predicted_target": "None",
+          "is_correct": false,
+          "category": "alias"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "trafficway",
+          "expected_target": "trafficway_type",
+          "predicted_target": "None",
+          "is_correct": false,
+          "category": "alias"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "lat",
+          "expected_target": "latitude",
+          "predicted_target": "None",
+          "is_correct": false,
+          "category": "alias"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "lng",
+          "expected_target": "longitude",
+          "predicted_target": "None",
+          "is_correct": false,
+          "category": "alias"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "police_badge_number",
+          "expected_target": "None",
+          "predicted_target": "None",
+          "is_correct": true,
+          "category": "distractor"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "insurance_policy_num",
+          "expected_target": "None",
+          "predicted_target": "None",
+          "is_correct": true,
+          "category": "distractor"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "witness_statement_text",
+          "expected_target": "None",
+          "predicted_target": "None",
+          "is_correct": true,
+          "category": "distractor"
+        },
+        {
+          "method": "Conventional Exact-Match Baseline",
+          "source_column": "reporting_agency_id",
+          "expected_target": "None",
+          "predicted_target": "None",
+          "is_correct": true,
+          "category": "distractor"
+        }
+      ]
+    },
+    "agent_assisted": {
+      "method": "Agent-Assisted Semantic Mapping",
+      "total_cases": 27,
+      "mapped_cases": 16,
+      "true_positives": 16,
+      "false_positives": 0,
+      "true_negatives": 4,
+      "false_negatives": 7,
+      "accuracy": 0.7407,
+      "precision": 1.0,
+      "recall": 0.6957,
+      "f1_score": 0.8205,
+      "execution_time_ms": 0.436,
+      "details": [
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "crash_record_id",
+          "expected_target": "crash_record_id",
+          "predicted_target": "crash_record_id",
+          "is_correct": true,
+          "category": "exact"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "crash_date",
+          "expected_target": "crash_date",
+          "predicted_target": "crash_date",
+          "is_correct": true,
+          "category": "exact"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "posted_speed_limit",
+          "expected_target": "posted_speed_limit",
+          "predicted_target": "posted_speed_limit",
+          "is_correct": true,
+          "category": "exact"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "weather_condition",
+          "expected_target": "weather_condition",
+          "predicted_target": "weather_condition",
+          "is_correct": true,
+          "category": "exact"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "lighting_condition",
+          "expected_target": "lighting_condition",
+          "predicted_target": "lighting_condition",
+          "is_correct": true,
+          "category": "exact"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "first_crash_type",
+          "expected_target": "first_crash_type",
+          "predicted_target": "None",
+          "is_correct": false,
+          "category": "exact"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "trafficway_type",
+          "expected_target": "trafficway_type",
+          "predicted_target": "None",
+          "is_correct": false,
+          "category": "exact"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "latitude",
+          "expected_target": "latitude",
+          "predicted_target": "latitude",
+          "is_correct": true,
+          "category": "exact"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "longitude",
+          "expected_target": "longitude",
+          "predicted_target": "longitude",
+          "is_correct": true,
+          "category": "exact"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "collision_date",
+          "expected_target": "crash_date",
+          "predicted_target": "crash_date",
+          "is_correct": true,
+          "category": "alias"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "date_of_crash",
+          "expected_target": "crash_date",
+          "predicted_target": "None",
+          "is_correct": false,
+          "category": "alias"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "incident_id",
+          "expected_target": "crash_record_id",
+          "predicted_target": "crash_record_id",
+          "is_correct": true,
+          "category": "alias"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "event_id",
+          "expected_target": "crash_record_id",
+          "predicted_target": "crash_record_id",
+          "is_correct": true,
+          "category": "alias"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "speed_limit",
+          "expected_target": "posted_speed_limit",
+          "predicted_target": "posted_speed_limit",
+          "is_correct": true,
+          "category": "alias"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "posted_speed",
+          "expected_target": "posted_speed_limit",
+          "predicted_target": "posted_speed_limit",
+          "is_correct": true,
+          "category": "alias"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "weather",
+          "expected_target": "weather_condition",
+          "predicted_target": "weather_condition",
+          "is_correct": true,
+          "category": "alias"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "weather_cond",
+          "expected_target": "weather_condition",
+          "predicted_target": "None",
+          "is_correct": false,
+          "category": "alias"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "lighting",
+          "expected_target": "lighting_condition",
+          "predicted_target": "lighting_condition",
+          "is_correct": true,
+          "category": "alias"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "crash_type",
+          "expected_target": "first_crash_type",
+          "predicted_target": "None",
+          "is_correct": false,
+          "category": "alias"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "roadway_type",
+          "expected_target": "trafficway_type",
+          "predicted_target": "None",
+          "is_correct": false,
+          "category": "alias"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "trafficway",
+          "expected_target": "trafficway_type",
+          "predicted_target": "None",
+          "is_correct": false,
+          "category": "alias"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "lat",
+          "expected_target": "latitude",
+          "predicted_target": "latitude",
+          "is_correct": true,
+          "category": "alias"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "lng",
+          "expected_target": "longitude",
+          "predicted_target": "longitude",
+          "is_correct": true,
+          "category": "alias"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "police_badge_number",
+          "expected_target": "None",
+          "predicted_target": "None",
+          "is_correct": true,
+          "category": "distractor"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "insurance_policy_num",
+          "expected_target": "None",
+          "predicted_target": "None",
+          "is_correct": true,
+          "category": "distractor"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "witness_statement_text",
+          "expected_target": "None",
+          "predicted_target": "None",
+          "is_correct": true,
+          "category": "distractor"
+        },
+        {
+          "method": "Agent-Assisted Semantic Mapping",
+          "source_column": "reporting_agency_id",
+          "expected_target": "None",
+          "predicted_target": "None",
+          "is_correct": true,
+          "category": "distractor"
+        }
+      ]
+    },
+    "delta_f1": 0.3538,
+    "delta_accuracy": 0.3333,
+    "delta_recall": 0.3914
+  },
+  "real_world_integration_comparison": {
+    "dataset_rows": 50000,
+    "conventional": {
+      "method": "Conventional Exact-Match Pipeline",
+      "schema_mapping_automated": false,
+      "requires_manual_column_aliasing": true,
+      "cardinality_enforcement": "None (relies on developer vigilance)",
+      "row_multiplication_incidents": 1,
+      "unintended_rows_added_under_duplicates": 16286,
+      "execution_time_ms": 90.21,
+      "output_records": 66286,
+      "provenance_generated": false,
+      "validation_passed": false
+    },
+    "agent_assisted": {
+      "method": "Agent-Assisted UrbanPulse Pipeline",
+      "schema_mapping_automated": true,
+      "requires_manual_column_aliasing": false,
+      "cardinality_enforcement": "Strict Many-to-One Pre-Deduplication Guard",
+      "row_multiplication_incidents": 0,
+      "unintended_rows_added_under_duplicates": 0,
+      "execution_time_ms": 416.71,
+      "output_records": 50000,
+      "provenance_generated": true,
+      "validation_passed": true,
+      "join_steps": [
+        {
+          "step": "NOAA Weather Temporal Join",
+          "target_domain": "Meteorological Conditions",
+          "matched_records": 48599,
+          "match_rate_pct": 97.2,
+          "cardinality": "many-to-one (crashes to weather dates)",
+          "multiplication_prevented": true
+        },
+        {
+          "step": "OpenAQ PM2.5 Temporal Join",
+          "target_domain": "Ambient Air Quality",
+          "matched_records": 48492,
+          "match_rate_pct": 96.98,
+          "cardinality": "many-to-one (crashes to PM2.5 dates)",
+          "multiplication_prevented": true
+        },
+        {
+          "step": "OpenStreetMap Infrastructure Feature Join",
+          "target_domain": "Roadway Infrastructure",
+          "matched_records": 49385,
+          "match_rate_pct": 98.77,
+          "cardinality": "one-to-one (record-level match)",
+          "multiplication_prevented": true
+        }
+      ]
+    }
+  }
+}

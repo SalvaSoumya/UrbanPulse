@@ -1,0 +1,13 @@
+source_column,expected_canonical,exact_name_prediction,alias_rule_prediction,exact_name_correct,alias_rule_correct
+crash_date,crash_date,crash_date,crash_date,True,True
+collision_date,crash_date,,crash_date,False,True
+date_of_crash,crash_date,,crash_date,False,True
+weather_condition,weather_condition,weather_condition,weather_condition,True,True
+weather,weather_condition,,weather_condition,False,True
+weather_cond,weather_condition,,weather_condition,False,True
+posted_speed_limit,posted_speed_limit,posted_speed_limit,posted_speed_limit,True,True
+speed_limit,posted_speed_limit,,posted_speed_limit,False,True
+posted_speed,posted_speed_limit,,posted_speed_limit,False,True
+trafficway_type,trafficway_type,trafficway_type,trafficway_type,True,True
+roadway_type,trafficway_type,,trafficway_type,False,True
+trafficway,trafficway_type,,trafficway_type,False,True

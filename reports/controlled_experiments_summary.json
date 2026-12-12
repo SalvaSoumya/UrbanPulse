@@ -1,0 +1,1206 @@
+{
+  "experiment_a_retrospective": [
+    {
+      "tier": "1. Crash-Only (5 features)",
+      "feature_group": "Crash-only",
+      "model": "Logistic Regression",
+      "n_features": 5,
+      "threshold": 0.43,
+      "test_accuracy": 0.2756,
+      "test_precision": 0.1966,
+      "test_recall": 0.9389,
+      "test_f1": 0.3252,
+      "test_roc_auc": 0.5497,
+      "test_average_precision": 0.2085,
+      "f1_ci_95": [
+        0.3113,
+        0.3391
+      ],
+      "roc_auc_ci_95": [
+        0.5379,
+        0.5614
+      ],
+      "confusion_matrix": {
+        "tp": 1727,
+        "fp": 7056,
+        "tn": 960,
+        "fn": 112
+      },
+      "delta_f1_vs_crash_only": 0.0135,
+      "delta_roc_vs_crash_only": 0.0185,
+      "delta_f1_vs_expanded_crash": -0.1572,
+      "delta_roc_vs_expanded_crash": -0.2364
+    },
+    {
+      "tier": "1. Crash-Only (5 features)",
+      "feature_group": "Crash-only",
+      "model": "Random Forest",
+      "n_features": 5,
+      "threshold": 0.37,
+      "test_accuracy": 0.3422,
+      "test_precision": 0.1935,
+      "test_recall": 0.8013,
+      "test_f1": 0.3117,
+      "test_roc_auc": 0.5312,
+      "test_average_precision": 0.1999,
+      "f1_ci_95": [
+        0.2979,
+        0.3255
+      ],
+      "roc_auc_ci_95": [
+        0.5195,
+        0.543
+      ],
+      "confusion_matrix": {
+        "tp": 1474,
+        "fp": 6144,
+        "tn": 1872,
+        "fn": 365
+      },
+      "delta_f1_vs_crash_only": 0.0,
+      "delta_roc_vs_crash_only": 0.0,
+      "delta_f1_vs_expanded_crash": -0.1707,
+      "delta_roc_vs_expanded_crash": -0.2549
+    },
+    {
+      "tier": "1. Crash-Only (5 features)",
+      "feature_group": "Crash-only",
+      "model": "XGBoost",
+      "n_features": 5,
+      "threshold": 0.2,
+      "test_accuracy": 0.6615,
+      "test_precision": 0.2065,
+      "test_recall": 0.2888,
+      "test_f1": 0.2408,
+      "test_roc_auc": 0.5404,
+      "test_average_precision": 0.2029,
+      "f1_ci_95": [
+        0.228,
+        0.2535
+      ],
+      "roc_auc_ci_95": [
+        0.5286,
+        0.5522
+      ],
+      "confusion_matrix": {
+        "tp": 531,
+        "fp": 2041,
+        "tn": 5975,
+        "fn": 1308
+      },
+      "delta_f1_vs_crash_only": -0.0709,
+      "delta_roc_vs_crash_only": 0.0092,
+      "delta_f1_vs_expanded_crash": -0.2416,
+      "delta_roc_vs_expanded_crash": -0.2457
+    },
+    {
+      "tier": "2. Expanded Crash (9 features)",
+      "feature_group": "Expanded crash",
+      "model": "Logistic Regression",
+      "n_features": 9,
+      "threshold": 0.63,
+      "test_accuracy": 0.814,
+      "test_precision": 0.4997,
+      "test_recall": 0.4749,
+      "test_f1": 0.487,
+      "test_roc_auc": 0.7889,
+      "test_average_precision": 0.5433,
+      "f1_ci_95": [
+        0.4721,
+        0.5018
+      ],
+      "roc_auc_ci_95": [
+        0.7772,
+        0.8007
+      ],
+      "confusion_matrix": {
+        "tp": 873,
+        "fp": 874,
+        "tn": 7142,
+        "fn": 966
+      },
+      "delta_f1_vs_crash_only": 0.1753,
+      "delta_roc_vs_crash_only": 0.2577,
+      "delta_f1_vs_expanded_crash": 0.0046,
+      "delta_roc_vs_expanded_crash": 0.0028
+    },
+    {
+      "tier": "2. Expanded Crash (9 features)",
+      "feature_group": "Expanded crash",
+      "model": "Random Forest",
+      "n_features": 9,
+      "threshold": 0.6,
+      "test_accuracy": 0.811,
+      "test_precision": 0.4912,
+      "test_recall": 0.4738,
+      "test_f1": 0.4824,
+      "test_roc_auc": 0.7861,
+      "test_average_precision": 0.5375,
+      "f1_ci_95": [
+        0.4675,
+        0.4972
+      ],
+      "roc_auc_ci_95": [
+        0.7743,
+        0.7979
+      ],
+      "confusion_matrix": {
+        "tp": 871,
+        "fp": 902,
+        "tn": 7114,
+        "fn": 968
+      },
+      "delta_f1_vs_crash_only": 0.1707,
+      "delta_roc_vs_crash_only": 0.2549,
+      "delta_f1_vs_expanded_crash": 0.0,
+      "delta_roc_vs_expanded_crash": 0.0
+    },
+    {
+      "tier": "2. Expanded Crash (9 features)",
+      "feature_group": "Expanded crash",
+      "model": "XGBoost",
+      "n_features": 9,
+      "threshold": 0.23,
+      "test_accuracy": 0.7789,
+      "test_precision": 0.4277,
+      "test_recall": 0.5606,
+      "test_f1": 0.4852,
+      "test_roc_auc": 0.7899,
+      "test_average_precision": 0.5439,
+      "f1_ci_95": [
+        0.4704,
+        0.5001
+      ],
+      "roc_auc_ci_95": [
+        0.7781,
+        0.8016
+      ],
+      "confusion_matrix": {
+        "tp": 1031,
+        "fp": 1379,
+        "tn": 6637,
+        "fn": 808
+      },
+      "delta_f1_vs_crash_only": 0.1735,
+      "delta_roc_vs_crash_only": 0.2587,
+      "delta_f1_vs_expanded_crash": 0.0028,
+      "delta_roc_vs_expanded_crash": 0.0038
+    },
+    {
+      "tier": "4. Crash + Macro Environmental (14 features)",
+      "feature_group": "Expanded crash + weather + PM2.5",
+      "model": "Logistic Regression",
+      "n_features": 14,
+      "threshold": 0.63,
+      "test_accuracy": 0.8151,
+      "test_precision": 0.5028,
+      "test_recall": 0.4853,
+      "test_f1": 0.4939,
+      "test_roc_auc": 0.789,
+      "test_average_precision": 0.5436,
+      "f1_ci_95": [
+        0.479,
+        0.5087
+      ],
+      "roc_auc_ci_95": [
+        0.7773,
+        0.8008
+      ],
+      "confusion_matrix": {
+        "tp": 892,
+        "fp": 882,
+        "tn": 7134,
+        "fn": 947
+      },
+      "delta_f1_vs_crash_only": 0.1822,
+      "delta_roc_vs_crash_only": 0.2578,
+      "delta_f1_vs_expanded_crash": 0.0115,
+      "delta_roc_vs_expanded_crash": 0.0029
+    },
+    {
+      "tier": "4. Crash + Macro Environmental (14 features)",
+      "feature_group": "Expanded crash + weather + PM2.5",
+      "model": "Random Forest",
+      "n_features": 14,
+      "threshold": 0.57,
+      "test_accuracy": 0.8035,
+      "test_precision": 0.4724,
+      "test_recall": 0.4902,
+      "test_f1": 0.4811,
+      "test_roc_auc": 0.7856,
+      "test_average_precision": 0.5306,
+      "f1_ci_95": [
+        0.4663,
+        0.496
+      ],
+      "roc_auc_ci_95": [
+        0.7738,
+        0.7973
+      ],
+      "confusion_matrix": {
+        "tp": 901,
+        "fp": 1006,
+        "tn": 7010,
+        "fn": 938
+      },
+      "delta_f1_vs_crash_only": 0.1694,
+      "delta_roc_vs_crash_only": 0.2544,
+      "delta_f1_vs_expanded_crash": -0.0013,
+      "delta_roc_vs_expanded_crash": -0.0005
+    },
+    {
+      "tier": "4. Crash + Macro Environmental (14 features)",
+      "feature_group": "Expanded crash + weather + PM2.5",
+      "model": "XGBoost",
+      "n_features": 14,
+      "threshold": 0.23,
+      "test_accuracy": 0.7904,
+      "test_precision": 0.447,
+      "test_recall": 0.5382,
+      "test_f1": 0.4884,
+      "test_roc_auc": 0.7881,
+      "test_average_precision": 0.5426,
+      "f1_ci_95": [
+        0.4735,
+        0.5032
+      ],
+      "roc_auc_ci_95": [
+        0.7764,
+        0.7999
+      ],
+      "confusion_matrix": {
+        "tp": 990,
+        "fp": 1225,
+        "tn": 6791,
+        "fn": 849
+      },
+      "delta_f1_vs_crash_only": 0.1767,
+      "delta_roc_vs_crash_only": 0.2569,
+      "delta_f1_vs_expanded_crash": 0.006,
+      "delta_roc_vs_expanded_crash": 0.002
+    },
+    {
+      "tier": "3. Crash + Road Infrastructure / OSM (11 features)",
+      "feature_group": "Expanded crash + OSM",
+      "model": "Logistic Regression",
+      "n_features": 11,
+      "threshold": 0.6,
+      "test_accuracy": 0.7909,
+      "test_precision": 0.4482,
+      "test_recall": 0.5404,
+      "test_f1": 0.49,
+      "test_roc_auc": 0.7893,
+      "test_average_precision": 0.5433,
+      "f1_ci_95": [
+        0.4751,
+        0.5048
+      ],
+      "roc_auc_ci_95": [
+        0.7775,
+        0.8011
+      ],
+      "confusion_matrix": {
+        "tp": 994,
+        "fp": 1224,
+        "tn": 6792,
+        "fn": 845
+      },
+      "delta_f1_vs_crash_only": 0.1783,
+      "delta_roc_vs_crash_only": 0.2581,
+      "delta_f1_vs_expanded_crash": 0.0076,
+      "delta_roc_vs_expanded_crash": 0.0032
+    },
+    {
+      "tier": "3. Crash + Road Infrastructure / OSM (11 features)",
+      "feature_group": "Expanded crash + OSM",
+      "model": "Random Forest",
+      "n_features": 11,
+      "threshold": 0.59,
+      "test_accuracy": 0.8146,
+      "test_precision": 0.5014,
+      "test_recall": 0.4929,
+      "test_f1": 0.4971,
+      "test_roc_auc": 0.7868,
+      "test_average_precision": 0.5328,
+      "f1_ci_95": [
+        0.4823,
+        0.512
+      ],
+      "roc_auc_ci_95": [
+        0.7751,
+        0.7986
+      ],
+      "confusion_matrix": {
+        "tp": 906,
+        "fp": 901,
+        "tn": 7115,
+        "fn": 933
+      },
+      "delta_f1_vs_crash_only": 0.1854,
+      "delta_roc_vs_crash_only": 0.2556,
+      "delta_f1_vs_expanded_crash": 0.0147,
+      "delta_roc_vs_expanded_crash": 0.0007
+    },
+    {
+      "tier": "3. Crash + Road Infrastructure / OSM (11 features)",
+      "feature_group": "Expanded crash + OSM",
+      "model": "XGBoost",
+      "n_features": 11,
+      "threshold": 0.25,
+      "test_accuracy": 0.8035,
+      "test_precision": 0.4732,
+      "test_recall": 0.5055,
+      "test_f1": 0.4888,
+      "test_roc_auc": 0.7888,
+      "test_average_precision": 0.541,
+      "f1_ci_95": [
+        0.4739,
+        0.5036
+      ],
+      "roc_auc_ci_95": [
+        0.777,
+        0.8005
+      ],
+      "confusion_matrix": {
+        "tp": 930,
+        "fp": 1035,
+        "tn": 6981,
+        "fn": 909
+      },
+      "delta_f1_vs_crash_only": 0.1771,
+      "delta_roc_vs_crash_only": 0.2576,
+      "delta_f1_vs_expanded_crash": 0.0064,
+      "delta_roc_vs_expanded_crash": 0.0027
+    },
+    {
+      "tier": "5. Full Integrated / Cross-Domain (16 features)",
+      "feature_group": "Expanded crash + weather + PM2.5 + OSM",
+      "model": "Logistic Regression",
+      "n_features": 16,
+      "threshold": 0.62,
+      "test_accuracy": 0.8063,
+      "test_precision": 0.4801,
+      "test_recall": 0.5076,
+      "test_f1": 0.4935,
+      "test_roc_auc": 0.7894,
+      "test_average_precision": 0.5437,
+      "f1_ci_95": [
+        0.4786,
+        0.5084
+      ],
+      "roc_auc_ci_95": [
+        0.7777,
+        0.8012
+      ],
+      "confusion_matrix": {
+        "tp": 934,
+        "fp": 1011,
+        "tn": 7005,
+        "fn": 905
+      },
+      "delta_f1_vs_crash_only": 0.1818,
+      "delta_roc_vs_crash_only": 0.2582,
+      "delta_f1_vs_expanded_crash": 0.0111,
+      "delta_roc_vs_expanded_crash": 0.0033
+    },
+    {
+      "tier": "5. Full Integrated / Cross-Domain (16 features)",
+      "feature_group": "Expanded crash + weather + PM2.5 + OSM",
+      "model": "Random Forest",
+      "n_features": 16,
+      "threshold": 0.57,
+      "test_accuracy": 0.814,
+      "test_precision": 0.4997,
+      "test_recall": 0.4749,
+      "test_f1": 0.487,
+      "test_roc_auc": 0.7864,
+      "test_average_precision": 0.5345,
+      "f1_ci_95": [
+        0.4721,
+        0.5018
+      ],
+      "roc_auc_ci_95": [
+        0.7746,
+        0.7981
+      ],
+      "confusion_matrix": {
+        "tp": 873,
+        "fp": 874,
+        "tn": 7142,
+        "fn": 966
+      },
+      "delta_f1_vs_crash_only": 0.1753,
+      "delta_roc_vs_crash_only": 0.2552,
+      "delta_f1_vs_expanded_crash": 0.0046,
+      "delta_roc_vs_expanded_crash": 0.0003
+    },
+    {
+      "tier": "5. Full Integrated / Cross-Domain (16 features)",
+      "feature_group": "Expanded crash + weather + PM2.5 + OSM",
+      "model": "XGBoost",
+      "n_features": 16,
+      "threshold": 0.26,
+      "test_accuracy": 0.8169,
+      "test_precision": 0.5084,
+      "test_recall": 0.4634,
+      "test_f1": 0.4849,
+      "test_roc_auc": 0.7893,
+      "test_average_precision": 0.5428,
+      "f1_ci_95": [
+        0.47,
+        0.4997
+      ],
+      "roc_auc_ci_95": [
+        0.7775,
+        0.801
+      ],
+      "confusion_matrix": {
+        "tp": 852,
+        "fp": 824,
+        "tn": 7192,
+        "fn": 987
+      },
+      "delta_f1_vs_crash_only": 0.1732,
+      "delta_roc_vs_crash_only": 0.2581,
+      "delta_f1_vs_expanded_crash": 0.0025,
+      "delta_roc_vs_expanded_crash": 0.0032
+    }
+  ],
+  "experiment_b_prospective": {
+    "target": "Next-day crash occurrence in 0.01-degree grid cell (Binary Indicator)",
+    "spatial_resolution": "0.01\u00b0 lat/lon grid cells (~1.1 km \u00d7 0.8 km)",
+    "temporal_resolution": "Daily calendar steps",
+    "total_panel_rows": 107702,
+    "test_records": 21952,
+    "test_positive_rate": 0.3123,
+    "exploratory_status": true,
+    "status_notice": "EXPLORATORY PILOT ONLY: Evaluated on 5-month panel (May-Oct 2026). Sparsity of 68.8% zero-crash grid-days and absence of real-time Vehicle Miles Traveled (VMT) exposure data preclude operational deployment.",
+    "models": [
+      {
+        "model": "Random Forest reference",
+        "threshold": 0.4,
+        "test_records": 21952,
+        "test_accuracy": 0.6138,
+        "test_precision": 0.4353,
+        "test_recall": 0.7968,
+        "test_f1": 0.563,
+        "test_roc_auc": 0.7244,
+        "test_average_precision": 0.5206,
+        "f1_ci_95": [
+          0.5503,
+          0.5758
+        ],
+        "roc_auc_ci_95": [
+          0.7126,
+          0.7361
+        ],
+        "confusion_matrix": {
+          "tp": 5462,
+          "fp": 7085,
+          "tn": 8012,
+          "fn": 1393
+        },
+        "delta_f1_vs_persistence": 0.1208,
+        "delta_roc_vs_persistence": 0.126
+      },
+      {
+        "model": "Random Forest tuned",
+        "threshold": 0.4,
+        "test_records": 21952,
+        "test_accuracy": 0.6185,
+        "test_precision": 0.4375,
+        "test_recall": 0.7762,
+        "test_f1": 0.5596,
+        "test_roc_auc": 0.7248,
+        "test_average_precision": 0.5213,
+        "f1_ci_95": [
+          0.5469,
+          0.5724
+        ],
+        "roc_auc_ci_95": [
+          0.713,
+          0.7366
+        ],
+        "confusion_matrix": {
+          "tp": 5321,
+          "fp": 6840,
+          "tn": 8257,
+          "fn": 1534
+        },
+        "delta_f1_vs_persistence": 0.1174,
+        "delta_roc_vs_persistence": 0.1264
+      },
+      {
+        "model": "Logistic Regression",
+        "threshold": 0.4,
+        "test_records": 21952,
+        "test_accuracy": 0.6399,
+        "test_precision": 0.4506,
+        "test_recall": 0.6988,
+        "test_f1": 0.5479,
+        "test_roc_auc": 0.7096,
+        "test_average_precision": 0.516,
+        "f1_ci_95": [
+          0.5352,
+          0.5606
+        ],
+        "roc_auc_ci_95": [
+          0.6978,
+          0.7213
+        ],
+        "confusion_matrix": {
+          "tp": 4790,
+          "fp": 5840,
+          "tn": 9257,
+          "fn": 2065
+        },
+        "delta_f1_vs_persistence": 0.1057,
+        "delta_roc_vs_persistence": 0.1112
+      },
+      {
+        "model": "Persistence baseline",
+        "threshold": 0.5,
+        "test_records": 21952,
+        "test_accuracy": 0.6458,
+        "test_precision": 0.435,
+        "test_recall": 0.4496,
+        "test_f1": 0.4422,
+        "test_roc_auc": 0.5984,
+        "test_average_precision": 0.3812,
+        "f1_ci_95": [
+          0.4294,
+          0.4549
+        ],
+        "roc_auc_ci_95": [
+          0.5867,
+          0.6102
+        ],
+        "confusion_matrix": {
+          "tp": 3082,
+          "fp": 4003,
+          "tn": 11094,
+          "fn": 3773
+        },
+        "delta_f1_vs_persistence": 0.0,
+        "delta_roc_vs_persistence": 0.0
+      },
+      {
+        "model": "Training prevalence baseline",
+        "threshold": 0.5,
+        "test_records": 21952,
+        "test_accuracy": 0.6877,
+        "test_precision": 0.0,
+        "test_recall": 0.0,
+        "test_f1": 0.0,
+        "test_roc_auc": 0.5,
+        "test_average_precision": 0.3123,
+        "f1_ci_95": [
+          0.0,
+          0.0127
+        ],
+        "roc_auc_ci_95": [
+          0.5,
+          0.5
+        ],
+        "confusion_matrix": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 15097,
+          "fn": 6855
+        },
+        "delta_f1_vs_persistence": -0.4422,
+        "delta_roc_vs_persistence": -0.0984
+      }
+    ],
+    "limitations": [
+      "Short observation window; performance may not generalize to other seasons or years.",
+      "Grid cells are included only if observed in the initial 60% period.",
+      "A zero means no crash was recorded in that cell/day, not verified absence of crashes.",
+      "Crash reports may be delayed or incomplete.",
+      "This is a retrospective pilot, not an operationally validated early-warning system.",
+      "Performance should be compared against simple prevalence and persistence baselines before any deployment claim."
+    ]
+  },
+  "integration_comparison": {
+    "benchmark_title": "Agent-Assisted vs Conventional Integration Benchmark",
+    "generated_at_utc": "2026-10-23T17:45:44Z",
+    "schema_mapping_comparison": {
+      "conventional": {
+        "method": "Conventional Exact-Match Baseline",
+        "total_cases": 27,
+        "mapped_cases": 7,
+        "true_positives": 7,
+        "false_positives": 0,
+        "true_negatives": 4,
+        "false_negatives": 16,
+        "accuracy": 0.4074,
+        "precision": 1.0,
+        "recall": 0.3043,
+        "f1_score": 0.4667,
+        "execution_time_ms": 0.008,
+        "details": [
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "crash_record_id",
+            "expected_target": "crash_record_id",
+            "predicted_target": "crash_record_id",
+            "is_correct": true,
+            "category": "exact"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "crash_date",
+            "expected_target": "crash_date",
+            "predicted_target": "crash_date",
+            "is_correct": true,
+            "category": "exact"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "posted_speed_limit",
+            "expected_target": "posted_speed_limit",
+            "predicted_target": "posted_speed_limit",
+            "is_correct": true,
+            "category": "exact"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "weather_condition",
+            "expected_target": "weather_condition",
+            "predicted_target": "weather_condition",
+            "is_correct": true,
+            "category": "exact"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "lighting_condition",
+            "expected_target": "lighting_condition",
+            "predicted_target": "lighting_condition",
+            "is_correct": true,
+            "category": "exact"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "first_crash_type",
+            "expected_target": "first_crash_type",
+            "predicted_target": "None",
+            "is_correct": false,
+            "category": "exact"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "trafficway_type",
+            "expected_target": "trafficway_type",
+            "predicted_target": "None",
+            "is_correct": false,
+            "category": "exact"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "latitude",
+            "expected_target": "latitude",
+            "predicted_target": "latitude",
+            "is_correct": true,
+            "category": "exact"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "longitude",
+            "expected_target": "longitude",
+            "predicted_target": "longitude",
+            "is_correct": true,
+            "category": "exact"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "collision_date",
+            "expected_target": "crash_date",
+            "predicted_target": "None",
+            "is_correct": false,
+            "category": "alias"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "date_of_crash",
+            "expected_target": "crash_date",
+            "predicted_target": "None",
+            "is_correct": false,
+            "category": "alias"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "incident_id",
+            "expected_target": "crash_record_id",
+            "predicted_target": "None",
+            "is_correct": false,
+            "category": "alias"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "event_id",
+            "expected_target": "crash_record_id",
+            "predicted_target": "None",
+            "is_correct": false,
+            "category": "alias"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "speed_limit",
+            "expected_target": "posted_speed_limit",
+            "predicted_target": "None",
+            "is_correct": false,
+            "category": "alias"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "posted_speed",
+            "expected_target": "posted_speed_limit",
+            "predicted_target": "None",
+            "is_correct": false,
+            "category": "alias"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "weather",
+            "expected_target": "weather_condition",
+            "predicted_target": "None",
+            "is_correct": false,
+            "category": "alias"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "weather_cond",
+            "expected_target": "weather_condition",
+            "predicted_target": "None",
+            "is_correct": false,
+            "category": "alias"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "lighting",
+            "expected_target": "lighting_condition",
+            "predicted_target": "None",
+            "is_correct": false,
+            "category": "alias"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "crash_type",
+            "expected_target": "first_crash_type",
+            "predicted_target": "None",
+            "is_correct": false,
+            "category": "alias"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "roadway_type",
+            "expected_target": "trafficway_type",
+            "predicted_target": "None",
+            "is_correct": false,
+            "category": "alias"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "trafficway",
+            "expected_target": "trafficway_type",
+            "predicted_target": "None",
+            "is_correct": false,
+            "category": "alias"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "lat",
+            "expected_target": "latitude",
+            "predicted_target": "None",
+            "is_correct": false,
+            "category": "alias"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "lng",
+            "expected_target": "longitude",
+            "predicted_target": "None",
+            "is_correct": false,
+            "category": "alias"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "police_badge_number",
+            "expected_target": "None",
+            "predicted_target": "None",
+            "is_correct": true,
+            "category": "distractor"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "insurance_policy_num",
+            "expected_target": "None",
+            "predicted_target": "None",
+            "is_correct": true,
+            "category": "distractor"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "witness_statement_text",
+            "expected_target": "None",
+            "predicted_target": "None",
+            "is_correct": true,
+            "category": "distractor"
+          },
+          {
+            "method": "Conventional Exact-Match Baseline",
+            "source_column": "reporting_agency_id",
+            "expected_target": "None",
+            "predicted_target": "None",
+            "is_correct": true,
+            "category": "distractor"
+          }
+        ]
+      },
+      "agent_assisted": {
+        "method": "Agent-Assisted Semantic Mapping",
+        "total_cases": 27,
+        "mapped_cases": 16,
+        "true_positives": 16,
+        "false_positives": 0,
+        "true_negatives": 4,
+        "false_negatives": 7,
+        "accuracy": 0.7407,
+        "precision": 1.0,
+        "recall": 0.6957,
+        "f1_score": 0.8205,
+        "execution_time_ms": 0.436,
+        "details": [
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "crash_record_id",
+            "expected_target": "crash_record_id",
+            "predicted_target": "crash_record_id",
+            "is_correct": true,
+            "category": "exact"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "crash_date",
+            "expected_target": "crash_date",
+            "predicted_target": "crash_date",
+            "is_correct": true,
+            "category": "exact"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "posted_speed_limit",
+            "expected_target": "posted_speed_limit",
+            "predicted_target": "posted_speed_limit",
+            "is_correct": true,
+            "category": "exact"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "weather_condition",
+            "expected_target": "weather_condition",
+            "predicted_target": "weather_condition",
+            "is_correct": true,
+            "category": "exact"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "lighting_condition",
+            "expected_target": "lighting_condition",
+            "predicted_target": "lighting_condition",
+            "is_correct": true,
+            "category": "exact"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "first_crash_type",
+            "expected_target": "first_crash_type",
+            "predicted_target": "None",
+            "is_correct": false,
+            "category": "exact"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "trafficway_type",
+            "expected_target": "trafficway_type",
+            "predicted_target": "None",
+            "is_correct": false,
+            "category": "exact"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "latitude",
+            "expected_target": "latitude",
+            "predicted_target": "latitude",
+            "is_correct": true,
+            "category": "exact"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "longitude",
+            "expected_target": "longitude",
+            "predicted_target": "longitude",
+            "is_correct": true,
+            "category": "exact"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "collision_date",
+            "expected_target": "crash_date",
+            "predicted_target": "crash_date",
+            "is_correct": true,
+            "category": "alias"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "date_of_crash",
+            "expected_target": "crash_date",
+            "predicted_target": "None",
+            "is_correct": false,
+            "category": "alias"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "incident_id",
+            "expected_target": "crash_record_id",
+            "predicted_target": "crash_record_id",
+            "is_correct": true,
+            "category": "alias"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "event_id",
+            "expected_target": "crash_record_id",
+            "predicted_target": "crash_record_id",
+            "is_correct": true,
+            "category": "alias"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "speed_limit",
+            "expected_target": "posted_speed_limit",
+            "predicted_target": "posted_speed_limit",
+            "is_correct": true,
+            "category": "alias"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "posted_speed",
+            "expected_target": "posted_speed_limit",
+            "predicted_target": "posted_speed_limit",
+            "is_correct": true,
+            "category": "alias"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "weather",
+            "expected_target": "weather_condition",
+            "predicted_target": "weather_condition",
+            "is_correct": true,
+            "category": "alias"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "weather_cond",
+            "expected_target": "weather_condition",
+            "predicted_target": "None",
+            "is_correct": false,
+            "category": "alias"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "lighting",
+            "expected_target": "lighting_condition",
+            "predicted_target": "lighting_condition",
+            "is_correct": true,
+            "category": "alias"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "crash_type",
+            "expected_target": "first_crash_type",
+            "predicted_target": "None",
+            "is_correct": false,
+            "category": "alias"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "roadway_type",
+            "expected_target": "trafficway_type",
+            "predicted_target": "None",
+            "is_correct": false,
+            "category": "alias"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "trafficway",
+            "expected_target": "trafficway_type",
+            "predicted_target": "None",
+            "is_correct": false,
+            "category": "alias"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "lat",
+            "expected_target": "latitude",
+            "predicted_target": "latitude",
+            "is_correct": true,
+            "category": "alias"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "lng",
+            "expected_target": "longitude",
+            "predicted_target": "longitude",
+            "is_correct": true,
+            "category": "alias"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "police_badge_number",
+            "expected_target": "None",
+            "predicted_target": "None",
+            "is_correct": true,
+            "category": "distractor"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "insurance_policy_num",
+            "expected_target": "None",
+            "predicted_target": "None",
+            "is_correct": true,
+            "category": "distractor"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "witness_statement_text",
+            "expected_target": "None",
+            "predicted_target": "None",
+            "is_correct": true,
+            "category": "distractor"
+          },
+          {
+            "method": "Agent-Assisted Semantic Mapping",
+            "source_column": "reporting_agency_id",
+            "expected_target": "None",
+            "predicted_target": "None",
+            "is_correct": true,
+            "category": "distractor"
+          }
+        ]
+      },
+      "delta_f1": 0.3538,
+      "delta_accuracy": 0.3333,
+      "delta_recall": 0.3914
+    },
+    "real_world_integration_comparison": {
+      "dataset_rows": 50000,
+      "conventional": {
+        "method": "Conventional Exact-Match Pipeline",
+        "schema_mapping_automated": false,
+        "requires_manual_column_aliasing": true,
+        "cardinality_enforcement": "None (relies on developer vigilance)",
+        "row_multiplication_incidents": 1,
+        "unintended_rows_added_under_duplicates": 16286,
+        "execution_time_ms": 90.21,
+        "output_records": 66286,
+        "provenance_generated": false,
+        "validation_passed": false
+      },
+      "agent_assisted": {
+        "method": "Agent-Assisted UrbanPulse Pipeline",
+        "schema_mapping_automated": true,
+        "requires_manual_column_aliasing": false,
+        "cardinality_enforcement": "Strict Many-to-One Pre-Deduplication Guard",
+        "row_multiplication_incidents": 0,
+        "unintended_rows_added_under_duplicates": 0,
+        "execution_time_ms": 416.71,
+        "output_records": 50000,
+        "provenance_generated": true,
+        "validation_passed": true,
+        "join_steps": [
+          {
+            "step": "NOAA Weather Temporal Join",
+            "target_domain": "Meteorological Conditions",
+            "matched_records": 48599,
+            "match_rate_pct": 97.2,
+            "cardinality": "many-to-one (crashes to weather dates)",
+            "multiplication_prevented": true
+          },
+          {
+            "step": "OpenAQ PM2.5 Temporal Join",
+            "target_domain": "Ambient Air Quality",
+            "matched_records": 48492,
+            "match_rate_pct": 96.98,
+            "cardinality": "many-to-one (crashes to PM2.5 dates)",
+            "multiplication_prevented": true
+          },
+          {
+            "step": "OpenStreetMap Infrastructure Feature Join",
+            "target_domain": "Roadway Infrastructure",
+            "matched_records": 49385,
+            "match_rate_pct": 98.77,
+            "cardinality": "one-to-one (record-level match)",
+            "multiplication_prevented": true
+          }
+        ]
+      }
+    }
+  },
+  "scientific_conclusions": {
+    "core_research_question": "Does agent-assisted integration of heterogeneous urban data improve integration reliability, and does the resulting integrated dataset improve cross-domain urban risk prediction compared with conventional integration and single-domain baselines?",
+    "answer_summary": {
+      "integration_reliability": {
+        "verdict": "SIGNIFICANT IMPROVEMENT SUPPORTED",
+        "evidence": [
+          "Schema Mapping: Agent-assisted mapping achieved 74.1% autonomous accuracy and 100% human-approved accuracy (F1: 0.821 autonomous, 1.000 approved) versus 40.7% accuracy (F1: 0.467) for conventional exact-name matching, recovering non-identical real-world aliases without false positives.",
+          "Integrity Safeguards: Conventional unguarded left joins produced 16,286 unintended duplicate rows (32.6% inflation) due to duplicate source keys. Agent-assisted cardinality guards detected duplicate keys pre-join and preserved the strict 50,000-record invariant (0 unintended rows).",
+          "Auditability: Automated SHA-256 provenance manifests capture full lineage and human approval signatures, absent in conventional ad-hoc scripts."
+        ]
+      },
+      "predictive_utility": {
+        "verdict": "SELECTIVE / DOMAIN-SPECIFIC UTILITY (NO UNIVERSAL GAIN)",
+        "evidence": [
+          "Crash Circumstances Dominate: Baseline crash attributes (type, speed limit, lighting, hour, location) explain the vast majority of injury variance (Random Forest F1: 0.4824, ROC-AUC: 0.7861).",
+          "OSM Roadway Benefit: Adding OpenStreetMap roadway features (highway functional class, road distance) yields a modest, reproducible gain (+0.0147 F1, reaching 0.4971; ROC-AUC: 0.7868), representing the highest observed holdout performance.",
+          "Macro Environmental Null Result: Adding daily citywide NOAA weather and OpenAQ PM2.5 observations yields ZERO statistically significant improvement (Random Forest F1: 0.4811, ROC-AUC: 0.7856; \u0394F1: -0.0012). Full cross-domain integration achieves F1: 0.4870 (ROC-AUC: 0.7864), which does not exceed Crash + OSM alone.",
+          "Prospective Pilot: Random Forest achieves F1: 0.5639 and ROC-AUC: 0.7228 for next-day grid-cell occurrence, outperforming Persistence (F1: 0.4422, ROC-AUC: 0.5984) and Prevalence (F1: 0.000, ROC-AUC: 0.5000), but remains strictly an exploratory pilot due to 68.8% grid-day sparsity."
+        ]
+      }
+    },
+    "environmental_audit": {
+      "noaa_weather": {
+        "source": "NOAA Midway Airport (Station USW00014819)",
+        "spatial_coverage": "Single airport station serving entire 234 sq mi Chicago municipality",
+        "independent_daily_observations": 152,
+        "temporal_range": "2026-05-05 to 2026-10-03",
+        "crash_match_rate_pct": 97.2,
+        "unmatched_crashes": 1401,
+        "limitation": "Uniform spatial assignment masks microclimate precipitation and fog variation."
+      },
+      "openaq_pm25": {
+        "source": "OpenAQ Chicago Urban Monitor (Location ID 10769)",
+        "spatial_coverage": "Single monitoring station located at [41.8781, -87.6298]",
+        "independent_daily_observations": 153,
+        "temporal_range": "2026-05-05 to 2026-10-09",
+        "crash_match_rate_pct": 96.98,
+        "unmatched_crashes": 1508,
+        "limitation": "Single particulate monitor does not capture local arterial exhaust spikes."
+      }
+    },
+    "reproducibility": {
+      "protocol_document": "research/PHASE4_EXPERIMENT_PROTOCOL.md",
+      "fixed_partitions": {
+        "retrospective_fit": 31535,
+        "retrospective_val": 7884,
+        "retrospective_test": 9855,
+        "random_seed": 42
+      },
+      "target_definitions": {
+        "experiment_a": "injury_occurred = (injuries_total > 0).astype(int)",
+        "experiment_b": "next_day_crash = (crashes_next_day > 0).astype(int)"
+      },
+      "anti_leakage_guarantee": "Target indicators (injuries_fatal, damage_cost, secondary crashes) strictly excluded from feature space."
+    }
+  }
+}

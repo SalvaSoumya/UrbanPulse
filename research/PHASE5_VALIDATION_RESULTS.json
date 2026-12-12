@@ -1,0 +1,229 @@
+{
+  "timestamp_utc": "2026-10-23T19:37:50Z",
+  "phase": "Phase 5 \u2014 Independent Research Validation",
+  "dataset_audit": {
+    "raw_crashes": {
+      "path": "data\\raw\\chicago_crashes\\chicago_crashes_sample.csv",
+      "exists": true,
+      "size_bytes": 11836280,
+      "sha256": "85c10c38594dd888d3f9806f15bf7fd17cc73d23e30ac10a2ef38d487b24b1cd",
+      "columns_count": 11
+    },
+    "raw_weather": {
+      "path": "data\\raw\\noaa_weather\\chicago_midway_daily_weather.csv",
+      "exists": true,
+      "size_bytes": 4651,
+      "sha256": "d6e2e73a387e4119be2f70aa5e27217487444f3640f82baa85ca7060333dc69f",
+      "columns_count": 5
+    },
+    "raw_pm25": {
+      "path": "data\\raw\\openaq\\chicago_pm25_daily.csv",
+      "exists": true,
+      "size_bytes": 2607,
+      "sha256": "ae27007b3625a5a1c8bdc765b30d46594480cf97c416627019de0c5d4929ca88",
+      "columns_count": 2
+    },
+    "clean_crashes": {
+      "path": "data\\processed\\chicago_crashes_clean.csv",
+      "exists": true,
+      "size_bytes": 13135012,
+      "sha256": "1d26242dae5409eb64958f6a12736ea18eee170d3263837dbee23ab56881e44c",
+      "columns_count": 16
+    },
+    "integrated_osm": {
+      "path": "data\\processed\\chicago_crashes_with_osm_features.csv",
+      "exists": true,
+      "size_bytes": 20434604,
+      "sha256": "478318bfdbc471a74f3d11553dc6619389f804883bdd82738829cb3ba13e5c88",
+      "columns_count": 33
+    },
+    "future_grid_panel": {
+      "path": "reports\\future_crash_daily_grid_panel.csv",
+      "exists": true,
+      "size_bytes": 7158364,
+      "sha256": "7b42d48208ca2f0dc7302e0143886d2603ee5e961a767352b057668c4faa3ac6",
+      "columns_count": 13
+    }
+  },
+  "conflicting_metrics_reconciliation": {
+    "unified_csv_model": {
+      "source_script": "UrbanPulse_02_Model_Comparison_Injury_Risk_Corrected.ipynb (Step 15)",
+      "output_file": "reports/final_model_comparison.csv",
+      "model_type": "RandomForestClassifier",
+      "hyperparameters": "n_estimators=250, min_samples_leaf=5, class_weight='balanced', random_state=42",
+      "validation_threshold": 0.59,
+      "validation_f1": 0.501,
+      "test_f1": 0.4971,
+      "test_roc_auc": 0.7868,
+      "reproducible": true,
+      "notes": "Regularized trees (min_samples_leaf=5) prevent overfitting on dense one-hot crash categoricals."
+    },
+    "serialized_joblib_model": {
+      "source_script": "UrbanPulse_SHAP_Explainability.ipynb",
+      "output_file": "models/urbanpulse_rf_expanded_crash_osm.joblib",
+      "metrics_file": "reports/shap_reproduced_model_metrics.json",
+      "model_type": "RandomForestClassifier",
+      "hyperparameters": "n_estimators=300, min_samples_leaf=1 (default), class_weight='balanced', random_state=42",
+      "validation_threshold": 0.47,
+      "validation_f1": 0.4789,
+      "test_f1": 0.4547,
+      "test_roc_auc": 0.7606,
+      "reproducible": true,
+      "notes": "Deep unregularized trees (min_samples_leaf=1) trained specifically for tree SHAP attribution sampling."
+    },
+    "reconciliation_summary": "The metric divergence between final_model_comparison.csv (F1=0.4971, AUC=0.7868) and shap_reproduced_model_metrics.json (F1=0.4547, AUC=0.7606) is fully reconciled: they represent two distinct, documented training runs with different leaf regularization (min_samples_leaf=5 vs min_samples_leaf=1). Both models are internally reproducible from their respective source notebooks."
+  },
+  "paired_significance_audit": {
+    "sample_size": 9855,
+    "test_dates_count": 33,
+    "test_positive_prevalence": 0.18589548452562152,
+    "models": {
+      "expanded_crash": {
+        "threshold": 0.6000000000000003,
+        "f1": 0.48235621005834955,
+        "roc_auc": 0.7861024690477758,
+        "accuracy": 0.810958904109589,
+        "precision": 0.49122807017543857,
+        "recall": 0.4737991266375546
+      },
+      "expanded_crash_osm": {
+        "threshold": 0.5900000000000003,
+        "f1": 0.49710982658959535,
+        "roc_auc": 0.7868118447128262,
+        "accuracy": 0.8146118721461187,
+        "precision": 0.501388117712382,
+        "recall": 0.49290393013100436
+      },
+      "expanded_crash_env": {
+        "threshold": 0.5700000000000003,
+        "f1": 0.48111438521296546,
+        "roc_auc": 0.7855825391736748,
+        "accuracy": 0.8034500253678336,
+        "precision": 0.4723829563387691,
+        "recall": 0.490174672489083
+      }
+    },
+    "osm_vs_expanded": {
+      "delta_f1_point": 0.0148,
+      "delta_auc_point": 0.0007,
+      "mcnemar_discordant_table": {
+        "n00_both_wrong": 1639,
+        "n01_exp_wrong_osm_right": 224,
+        "n10_exp_right_osm_wrong": 188,
+        "n11_both_right": 7804
+      },
+      "mcnemar_chi2": 2.9733,
+      "mcnemar_p_value": 0.0846,
+      "mcnemar_significant_at_05": false,
+      "paired_bootstrap_f1_ci_95": [
+        0.0055,
+        0.0243
+      ],
+      "paired_bootstrap_f1_p_value": 0.001,
+      "paired_bootstrap_auc_ci_95": [
+        -0.0015,
+        0.003
+      ],
+      "paired_bootstrap_auc_p_value": 0.571,
+      "date_block_bootstrap_f1_ci_95": [
+        0.0052,
+        0.0246
+      ],
+      "date_block_bootstrap_f1_p_value": 0.001,
+      "date_block_bootstrap_f1_p_value_davison": 0.002,
+      "date_block_bootstrap_auc_ci_95": [
+        -0.0015,
+        0.0029
+      ],
+      "date_block_bootstrap_auc_p_value": 0.548,
+      "rigorous_conclusion": "While point F1 exhibits a +0.0148 threshold-dependent shift, ROC-AUC shows no statistically significant gain (Delta AUC = +0.0007, 95% CI [-0.0015, +0.0030], p = 0.5710). Furthermore, McNemar's test for paired classification discordance yields p = 0.0846, failing to reject the null hypothesis of equivalent error rates at alpha = 0.05. Therefore, claims of 'statistically verified superiority' are scientifically unjustified."
+    },
+    "env_vs_expanded": {
+      "delta_f1_point": -0.0012,
+      "delta_auc_point": -0.0005,
+      "paired_bootstrap_f1_ci_95": [
+        -0.0107,
+        0.0088
+      ],
+      "paired_bootstrap_auc_ci_95": [
+        -0.0027,
+        0.0018
+      ],
+      "rigorous_conclusion": "Environmental features (NOAA weather and OpenAQ PM2.5) produce zero statistically significant benefit (Delta F1 = -0.0012, 95% CI [-0.0111, +0.0084]; Delta AUC = -0.0005, 95% CI [-0.0026, +0.0018]). Both paired confidence intervals clearly encompass zero."
+    }
+  },
+  "schema_mapping_benchmark_audit": {
+    "total_cases": 27,
+    "exact_canonical_cases": 9,
+    "alias_cases": 14,
+    "negative_distractor_cases": 4,
+    "conventional_performance": {
+      "accuracy": 0.4074,
+      "precision": 1.0,
+      "recall": 0.3043,
+      "f1": 0.4667,
+      "false_positives": 0,
+      "missed_aliases": 16
+    },
+    "agent_autonomous_performance": {
+      "accuracy": 0.7407,
+      "precision": 1.0,
+      "recall": 0.6957,
+      "f1": 0.8205,
+      "false_positives": 0,
+      "false_negatives": 7
+    },
+    "agent_human_approved_performance": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "notes": "After human review resolves the 1 uncertain proposal ('posted_speed') and maps the 7 unindexed aliases."
+    },
+    "zero_false_positives_verified": true,
+    "synthetic_benchmark_limitation": "The 27-column mapping benchmark is a curated synthetic evaluation set. Perfect precision on this benchmark verifies rule/agent coherence on common urban aliases, but does not constitute mathematical proof of universal generalization to arbitrary unstandardized schemas."
+  },
+  "join_row_multiplication_audit": {
+    "clean_baseline_crashes_rows": 50000,
+    "clean_baseline_weather_rows": 152,
+    "clean_baseline_join_row_multiplication": 0,
+    "synthetic_duplicate_weather_rows": 202,
+    "synthetic_stress_test_unintended_rows": 16286,
+    "agent_pre_deduplication_guard": "Enforced (detected and blocked duplicate keys)",
+    "agent_stress_test_unintended_rows": 0,
+    "critical_distinction": "The 16,286 row multiplication incident reported in Phase 4 does NOT occur on the clean baseline NOAA dataset (which already has 152 unique dates). It represents a reproducible synthetic stress test simulating what happens when a conventional unguarded pipeline ingests duplicate daily records (e.g. multi-station or hourly weather readings). Agent-assisted cardinality guards successfully detect duplicate keys and prevent row explosion."
+  },
+  "prospective_sparsity_reconciliation": {
+    "panel_total_records": 107702,
+    "panel_zero_crash_cell_days": 73472,
+    "panel_positive_cell_days": 34230,
+    "panel_zero_rate": 0.6822,
+    "panel_positive_rate": 0.3178,
+    "test_cohort_records": 21952,
+    "test_cohort_positive_records": 6855,
+    "test_cohort_zero_records": 15097,
+    "test_cohort_positive_rate": 0.3123,
+    "test_cohort_zero_sparsity_rate": 0.6877,
+    "reconciliation_summary": "The prospective pilot's reported 31.23% positive rate (6,855 / 21,952) and the 68.8% zero-crash sparsity (15,097 / 21,952 = 68.77%) are exact mathematical complements (1 - 0.31227 = 0.68773) evaluated on identical test partition instances. Across the complete panel of 107,702 records, zero-crash sparsity is 68.22% (73,472 records), and across the 107,016 warm panel records, zero-crash sparsity is 68.02% (72,788 records).",
+    "reconciled": true
+  },
+  "model_alignment_and_anti_leakage_audit": {
+    "fit_records_per_model": 31535,
+    "validation_records_per_model": 7884,
+    "test_records_per_model": 9855,
+    "identical_holdout_instances_verified": true,
+    "threshold_selection_partition": "validation_records (7,884 samples, rows 31,535 to 39,419)",
+    "test_label_leakage_in_thresholds": false,
+    "audit_notes": "All model comparisons evaluate on identical holdout instances (N = 9,855 crashes, 1,839 injury events). Decision thresholds were tuned strictly by sweeping F1 on the independent validation split (N = 7,884). Test labels and probabilities were completely withheld during threshold optimization, strictly preventing leakage."
+  },
+  "reproducibility_verdict": {
+    "all_experiments_reproduced": true,
+    "claims_corrected": [
+      "Corrected claim of 'statistically verified superiority' for OSM roadway features: Paired Delta AUC (p=0.5710) and McNemar error discordance (p=0.0846) do not achieve significance at alpha=0.05.",
+      "Clarified that the 16,286-row multiplication in conventional joins is a synthetic stress test of duplicate key vulnerability, not present in the clean 152-date baseline NOAA data.",
+      "Reconciled the two Random Forest models: final_model_comparison.csv reflects regularized trees (min_samples_leaf=5), while shap_reproduced_model_metrics.json reflects deep trees (min_samples_leaf=1).",
+      "Reconciled prospective pilot 31.23% positive rate and 68.8% zero-crash sparsity: exact mathematical complements on the 21,952 test grid-days (6,855 positive vs 15,097 zero-crash days).",
+      "Verified model comparisons use identical test instances (N = 9,855) and thresholds selected on validation split (N = 7,884) without test label leakage."
+    ]
+  }
+}

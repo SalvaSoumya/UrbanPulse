@@ -1,0 +1,16 @@
+{
+  "feature_group": "Expanded crash + OSM",
+  "model": "Random Forest",
+  "n_features": 11,
+  "fit_records": 31535,
+  "validation_records": 7884,
+  "test_records": 9855,
+  "selected_threshold": 0.47,
+  "validation_f1": 0.47885402455661663,
+  "test_accuracy": 0.79583967529173,
+  "test_precision": 0.45156081808396126,
+  "test_recall": 0.4579694323144105,
+  "test_f1": 0.45474254742547426,
+  "test_roc_auc": 0.7606426420329762,
+  "test_average_precision": 0.4966898019736642
+}

@@ -1,0 +1,6 @@
+dataset,path,exists,rows,columns,matched_records,match_rate_percent,notes
+crashes_clean,data/processed/chicago_crashes_clean.csv,True,50000,16,,,Loaded
+crashes_weather,data/processed/chicago_crashes_with_weather.csv,True,50000,22,48599.0,97.2,Match flag: weather_matched
+crashes_weather_pm25,data/processed/chicago_crashes_weather_pm25.csv,True,50000,24,48492.0,96.98,Match flag: pm25_matched
+spatial_ready,data/processed/chicago_crashes_spatial_ready.csv,True,49385,24,,,Loaded
+crashes_osm_features,data/processed/chicago_crashes_with_osm_features.csv,True,49385,33,,,Loaded

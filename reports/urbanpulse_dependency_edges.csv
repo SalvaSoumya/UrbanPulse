@@ -1,0 +1,10 @@
+from_node,to_node,relationship
+Chicago crash records,Crash circumstances and injury labels,data dependency / lineage
+NOAA daily weather,Daily weather features,data dependency / lineage
+OpenAQ PM2.5,Daily PM2.5 features,data dependency / lineage
+OpenStreetMap road network,Road-network attributes,data dependency / lineage
+Crash circumstances and injury labels,Integrated urban crash table,data dependency / lineage
+Daily weather features,Integrated urban crash table,data dependency / lineage
+Daily PM2.5 features,Integrated urban crash table,data dependency / lineage
+Road-network attributes,Integrated urban crash table,data dependency / lineage
+Integrated urban crash table,Injury occurrence analysis,data dependency / lineage

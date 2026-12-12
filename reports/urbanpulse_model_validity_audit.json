@@ -1,0 +1,122 @@
+{
+  "dataset": "data\\processed\\chicago_crashes_with_osm_features.csv",
+  "shape": [
+    49385,
+    33
+  ],
+  "duplicate_rows": 0,
+  "target": {
+    "column": "injuries_total",
+    "labeled_records": 49274,
+    "missing_labels": 111,
+    "injury_prevalence": 0.181374
+  },
+  "target_related_columns": [
+    "injuries_total",
+    "injuries_fatal",
+    "injuries_total_missing",
+    "injuries_fatal_missing",
+    "injuries_total_model",
+    "injuries_fatal_model"
+  ],
+  "review_before_prediction_fields": [
+    "crash_record_id",
+    "injuries_total",
+    "injuries_fatal",
+    "injuries_total_missing",
+    "injuries_fatal_missing",
+    "injuries_total_model",
+    "injuries_fatal_model",
+    "coordinates_missing",
+    "weather_matched",
+    "pm25_matched",
+    "integration_date"
+  ],
+  "environmental_features_requiring_timing_review": [
+    "precipitation_mm",
+    "temperature_max_c",
+    "temperature_min_c",
+    "average_wind_speed_m_s",
+    "pm25_ug_m3",
+    "pm25_matched"
+  ],
+  "missingness": {
+    "posted_speed_limit": {
+      "missing_count": 0,
+      "missing_percent": 0.0
+    },
+    "weather_condition": {
+      "missing_count": 0,
+      "missing_percent": 0.0
+    },
+    "lighting_condition": {
+      "missing_count": 0,
+      "missing_percent": 0.0
+    },
+    "first_crash_type": {
+      "missing_count": 0,
+      "missing_percent": 0.0
+    },
+    "trafficway_type": {
+      "missing_count": 0,
+      "missing_percent": 0.0
+    },
+    "precipitation_mm": {
+      "missing_count": 1389,
+      "missing_percent": 2.813
+    },
+    "temperature_max_c": {
+      "missing_count": 1389,
+      "missing_percent": 2.813
+    },
+    "temperature_min_c": {
+      "missing_count": 1389,
+      "missing_percent": 2.813
+    },
+    "average_wind_speed_m_s": {
+      "missing_count": 1389,
+      "missing_percent": 2.813
+    },
+    "pm25_ug_m3": {
+      "missing_count": 1480,
+      "missing_percent": 2.997
+    },
+    "osm_highway_type": {
+      "missing_count": 0,
+      "missing_percent": 0.0
+    },
+    "osm_road_name": {
+      "missing_count": 692,
+      "missing_percent": 1.401
+    },
+    "osm_lanes": {
+      "missing_count": 24509,
+      "missing_percent": 49.628
+    },
+    "osm_maxspeed": {
+      "missing_count": 42664,
+      "missing_percent": 86.391
+    },
+    "osm_oneway": {
+      "missing_count": 0,
+      "missing_percent": 0.0
+    },
+    "osm_road_length_m": {
+      "missing_count": 0,
+      "missing_percent": 0.0
+    }
+  },
+  "chronological_audit_boundaries": {
+    "valid_timestamps": 49385,
+    "fit_end": "2026-08-13 14:56:00",
+    "validation_end": "2026-09-07 11:14:00",
+    "test_start": "2026-09-07 11:14:00"
+  },
+  "limitations": [
+    "This audit does not retrain models.",
+    "This audit does not prove that any feature is leakage-free.",
+    "Daily environmental aggregates may include post-crash observations.",
+    "The target represents injury occurrence among recorded crashes, not whether a crash will occur.",
+    "The audit boundaries do not verify the notebook's actual split."
+  ]
+}

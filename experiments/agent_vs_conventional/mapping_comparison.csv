@@ -1,0 +1,7 @@
+schema_id,method,correct_mappings,expected_mappings,mapping_accuracy,execution_time_ms,predicted_mapping
+schema_1,conventional_exact_match,4,4,1.0,0.0061,"{""crash_record_id"": ""crash_record_id"", ""crash_date"": ""crash_date"", ""latitude"": ""latitude"", ""longitude"": ""longitude""}"
+schema_1,alias_mapping_agent,4,4,1.0,0.127,"{""crash_record_id"": ""crash_record_id"", ""crash_date"": ""crash_date"", ""latitude"": ""latitude"", ""longitude"": ""longitude""}"
+schema_2,conventional_exact_match,0,4,0.0,0.0041,"{""incident_id"": null, ""timestamp"": null, ""lat"": null, ""lng"": null}"
+schema_2,alias_mapping_agent,4,4,1.0,0.0972,"{""incident_id"": ""crash_record_id"", ""timestamp"": ""crash_date"", ""lat"": ""latitude"", ""lng"": ""longitude""}"
+schema_3,conventional_exact_match,0,4,0.0,0.0034,"{""event_id"": null, ""datetime"": null, ""speed_limit"": null, ""weather"": null}"
+schema_3,alias_mapping_agent,4,4,1.0,0.0872,"{""event_id"": ""crash_record_id"", ""datetime"": ""crash_date"", ""speed_limit"": ""posted_speed_limit"", ""weather"": ""weather_condition""}"

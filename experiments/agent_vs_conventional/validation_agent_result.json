@@ -1,0 +1,95 @@
+{
+  "dataset_name": "Chicago Traffic Crashes",
+  "records": 50000,
+  "columns": 11,
+  "missing_cells": 1448,
+  "duplicate_rows": 0,
+  "missing_required_columns": [],
+  "coordinate_anomalies": 2,
+  "timestamp_anomalies": 0,
+  "duplicate_keys": 0,
+  "column_details": {
+    "crash_record_id": {
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "valid_count": 50000,
+      "zero_count": 0,
+      "dtype": "str"
+    },
+    "crash_date": {
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "valid_count": 50000,
+      "zero_count": 0,
+      "dtype": "str"
+    },
+    "posted_speed_limit": {
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "valid_count": 50000,
+      "zero_count": 81,
+      "dtype": "int64"
+    },
+    "weather_condition": {
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "valid_count": 50000,
+      "zero_count": 0,
+      "dtype": "str"
+    },
+    "lighting_condition": {
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "valid_count": 50000,
+      "zero_count": 0,
+      "dtype": "str"
+    },
+    "first_crash_type": {
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "valid_count": 50000,
+      "zero_count": 0,
+      "dtype": "str"
+    },
+    "trafficway_type": {
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "valid_count": 50000,
+      "zero_count": 0,
+      "dtype": "str"
+    },
+    "injuries_total": {
+      "missing_count": 111,
+      "missing_pct": 0.22,
+      "valid_count": 49889,
+      "zero_count": 40875,
+      "dtype": "float64"
+    },
+    "injuries_fatal": {
+      "missing_count": 111,
+      "missing_pct": 0.22,
+      "valid_count": 49889,
+      "zero_count": 49850,
+      "dtype": "float64"
+    },
+    "latitude": {
+      "missing_count": 613,
+      "missing_pct": 1.23,
+      "valid_count": 49387,
+      "zero_count": 2,
+      "dtype": "float64"
+    },
+    "longitude": {
+      "missing_count": 613,
+      "missing_pct": 1.23,
+      "valid_count": 49387,
+      "zero_count": 2,
+      "dtype": "float64"
+    }
+  },
+  "issues": [
+    "Dataset contains 1448 missing cells.",
+    "2 geocoded records fall outside Cook County / Chicago bounding box."
+  ],
+  "passed": true
+}

@@ -1,0 +1,108 @@
+{
+  "project_root": "C:\\Users\\Hp\\Downloads\\UrbanPulse",
+  "datasets_checked": 9,
+  "datasets_found": 9,
+  "datasets_missing": 0,
+  "datasets_with_errors": 0,
+  "datasets": [
+    {
+      "dataset": "raw_crashes",
+      "path": "data/raw/chicago_crashes/chicago_crashes_sample.csv",
+      "status": "OK",
+      "rows": 50000,
+      "columns": 11,
+      "duplicate_rows": 0,
+      "missing_cells": 1448,
+      "missing_percent": 0.263,
+      "column_names": "crash_record_id, crash_date, posted_speed_limit, weather_condition, lighting_condition, first_crash_type, trafficway_type, injuries_total, injuries_fatal, latitude, longitude"
+    },
+    {
+      "dataset": "clean_crashes",
+      "path": "data/processed/chicago_crashes_clean.csv",
+      "status": "OK",
+      "rows": 50000,
+      "columns": 16,
+      "duplicate_rows": 0,
+      "missing_cells": 1448,
+      "missing_percent": 0.181,
+      "column_names": "crash_record_id, crash_date, posted_speed_limit, weather_condition, lighting_condition, first_crash_type, trafficway_type, injuries_total, injuries_fatal, latitude, longitude, injuries_total_missing, injuries_fatal_missing, injuries_total_model, injuries_fatal_model, coordinates_missing"
+    },
+    {
+      "dataset": "crashes_weather",
+      "path": "data/processed/chicago_crashes_with_weather.csv",
+      "status": "OK",
+      "rows": 50000,
+      "columns": 22,
+      "duplicate_rows": 0,
+      "missing_cells": 7052,
+      "missing_percent": 0.641,
+      "column_names": "crash_record_id, crash_date, posted_speed_limit, weather_condition, lighting_condition, first_crash_type, trafficway_type, injuries_total, injuries_fatal, latitude, longitude, injuries_total_missing, injuries_fatal_missing, injuries_total_model, injuries_fatal_model, coordinates_missing, integration_date, precipitation_mm, temperature_max_c, temperature_min_c, average_wind_speed_m_s, weather_matched"
+    },
+    {
+      "dataset": "crashes_weather_pm25",
+      "path": "data/processed/chicago_crashes_weather_pm25.csv",
+      "status": "OK",
+      "rows": 50000,
+      "columns": 24,
+      "duplicate_rows": 0,
+      "missing_cells": 8560,
+      "missing_percent": 0.713,
+      "column_names": "crash_record_id, crash_date, posted_speed_limit, weather_condition, lighting_condition, first_crash_type, trafficway_type, injuries_total, injuries_fatal, latitude, longitude, injuries_total_missing, injuries_fatal_missing, injuries_total_model, injuries_fatal_model, coordinates_missing, integration_date, precipitation_mm, temperature_max_c, temperature_min_c, average_wind_speed_m_s, weather_matched, pm25_ug_m3, pm25_matched"
+    },
+    {
+      "dataset": "spatial_ready",
+      "path": "data/processed/chicago_crashes_spatial_ready.csv",
+      "status": "OK",
+      "rows": 49385,
+      "columns": 24,
+      "duplicate_rows": 0,
+      "missing_cells": 7258,
+      "missing_percent": 0.612,
+      "column_names": "crash_record_id, crash_date, posted_speed_limit, weather_condition, lighting_condition, first_crash_type, trafficway_type, injuries_total, injuries_fatal, latitude, longitude, injuries_total_missing, injuries_fatal_missing, injuries_total_model, injuries_fatal_model, coordinates_missing, integration_date, precipitation_mm, temperature_max_c, temperature_min_c, average_wind_speed_m_s, weather_matched, pm25_ug_m3, pm25_matched"
+    },
+    {
+      "dataset": "crashes_osm",
+      "path": "data/processed/chicago_crashes_with_osm.csv",
+      "status": "OK",
+      "rows": 49385,
+      "columns": 27,
+      "duplicate_rows": 0,
+      "missing_cells": 7258,
+      "missing_percent": 0.544,
+      "column_names": "crash_record_id, crash_date, posted_speed_limit, weather_condition, lighting_condition, first_crash_type, trafficway_type, injuries_total, injuries_fatal, latitude, longitude, injuries_total_missing, injuries_fatal_missing, injuries_total_model, injuries_fatal_model, coordinates_missing, integration_date, precipitation_mm, temperature_max_c, temperature_min_c, average_wind_speed_m_s, weather_matched, pm25_ug_m3, pm25_matched, osm_nearest_node, osm_nearest_edge, osm_nearest_road_distance_m"
+    },
+    {
+      "dataset": "crashes_osm_features",
+      "path": "data/processed/chicago_crashes_with_osm_features.csv",
+      "status": "OK",
+      "rows": 49385,
+      "columns": 33,
+      "duplicate_rows": 0,
+      "missing_cells": 75123,
+      "missing_percent": 4.61,
+      "column_names": "crash_record_id, crash_date, posted_speed_limit, weather_condition, lighting_condition, first_crash_type, trafficway_type, injuries_total, injuries_fatal, latitude, longitude, injuries_total_missing, injuries_fatal_missing, injuries_total_model, injuries_fatal_model, coordinates_missing, integration_date, precipitation_mm, temperature_max_c, temperature_min_c, average_wind_speed_m_s, weather_matched, pm25_ug_m3, pm25_matched, osm_nearest_node, osm_nearest_edge, osm_nearest_road_distance_m, osm_highway_type, osm_road_name, osm_lanes, osm_maxspeed, osm_oneway, osm_road_length_m"
+    },
+    {
+      "dataset": "pm25_raw",
+      "path": "data/raw/openaq/chicago_pm25_daily.csv",
+      "status": "OK",
+      "rows": 153,
+      "columns": 2,
+      "duplicate_rows": 0,
+      "missing_cells": 0,
+      "missing_percent": 0.0,
+      "column_names": "date, pm25_ug_m3"
+    },
+    {
+      "dataset": "weather_raw",
+      "path": "data/raw/noaa_weather/chicago_midway_daily_weather.csv",
+      "status": "OK",
+      "rows": 152,
+      "columns": 5,
+      "duplicate_rows": 0,
+      "missing_cells": 0,
+      "missing_percent": 0.0,
+      "column_names": "date, average_wind_speed_m_s, precipitation_mm, temperature_max_c, temperature_min_c"
+    }
+  ]
+}

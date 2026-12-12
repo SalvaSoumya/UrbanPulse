@@ -1,0 +1,2 @@
+integration_method,records,columns,missing_cells,missing_cell_percentage,duplicate_rows,duplicate_crash_ids,invalid_timestamps,missing_coordinate_records,invalid_coordinate_records,complete_required_records
+conventional,50000,11,1448,0.2633,0,0,0,613,0,49276

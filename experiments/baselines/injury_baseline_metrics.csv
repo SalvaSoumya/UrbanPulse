@@ -1,0 +1,2 @@
+model,train_records,test_records,test_start,test_end,accuracy,f1,roc_auc,pr_auc
+Logistic Regression,39911,9978,2026-09-07 12:19:00,2026-10-09 01:30:00,0.687913409500902,0.46236187845303867,0.7887279999358344,0.5384218784642227

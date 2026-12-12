@@ -1,0 +1,3 @@
+method,correct,total_cases,accuracy_percent,evidence_type
+Exact-name baseline,4,12,33.33,Synthetic benchmark
+Alias-rule mapping,12,12,100.0,Synthetic benchmark; rules defined in this notebook

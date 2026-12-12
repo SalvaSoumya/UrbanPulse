@@ -1,0 +1,7 @@
+{
+  "status": "PASSED",
+  "return_code": 0,
+  "command": "pytest -q tests\\agents\\test_validation_agent.py tests\\agents\\test_schema_mapping_agent.py",
+  "stdout": "\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m                                                                     [100%]\u001b[0m\n\u001b[32m\u001b[32m\u001b[1m4 passed\u001b[0m\u001b[32m in 0.54s\u001b[0m\u001b[0m\n",
+  "stderr": ""
+}

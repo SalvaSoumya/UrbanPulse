@@ -1,0 +1,62 @@
+{
+  "target": "whether at least one crash is recorded in the same grid cell on the next calendar day",
+  "grid_degrees": 0.01,
+  "initial_cell_count": 686,
+  "panel_rows": 107702,
+  "date_start": "2026-05-05",
+  "date_end": "2026-10-08",
+  "train_rows": 64484,
+  "validation_rows": 21266,
+  "test_rows": 21952,
+  "features": [
+    "grid_lat",
+    "grid_lon",
+    "crashes_previous_day",
+    "crashes_previous_7_days",
+    "weekday",
+    "month",
+    "day_of_month",
+    "pm25_ug_m3",
+    "pm25_matched"
+  ],
+  "environment_features_included": [
+    "pm25_ug_m3",
+    "pm25_matched"
+  ],
+  "metrics": [
+    {
+      "model": "Random Forest",
+      "threshold_selected_on_validation": 0.38,
+      "validation_f1": 0.574194952132289,
+      "test_records": 21952,
+      "test_positive_rate": 0.31227223032069973,
+      "test_accuracy": 0.6159347667638484,
+      "test_precision": 0.4368488539830101,
+      "test_recall": 0.7951859956236323,
+      "test_f1": 0.5639062742461077,
+      "test_roc_auc": 0.7227918444436167,
+      "test_average_precision": 0.5181833086734929
+    },
+    {
+      "model": "Logistic Regression",
+      "threshold_selected_on_validation": 0.38,
+      "validation_f1": 0.5580364563133692,
+      "test_records": 21952,
+      "test_positive_rate": 0.31227223032069973,
+      "test_accuracy": 0.6362973760932945,
+      "test_precision": 0.44800589481440545,
+      "test_recall": 0.7095550692924872,
+      "test_f1": 0.5492321589882565,
+      "test_roc_auc": 0.7084249787189449,
+      "test_average_precision": 0.5150207588697893
+    }
+  ],
+  "limitations": [
+    "Short observation window; performance may not generalize to other seasons or years.",
+    "Grid cells are included only if observed in the initial 60% period.",
+    "A zero means no crash was recorded in that cell/day, not verified absence of crashes.",
+    "Crash reports may be delayed or incomplete.",
+    "This is a retrospective pilot, not an operationally validated early-warning system.",
+    "Performance should be compared against simple prevalence and persistence baselines before any deployment claim."
+  ]
+}
